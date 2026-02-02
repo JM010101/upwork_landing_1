@@ -1,6 +1,6 @@
 # TasqGrid Landing Pages
 
-Two professional landing pages for TasqGrid, an operations continuity platform for small businesses.
+Two professional landing pages for TasqGrid.
 
 ## Pages
 
